@@ -1,0 +1,17 @@
+{
+  "name": "roblox-test-report-pipeline",
+  "version": "1.0.0",
+  "description": "Search YouTube for Roblox anime games, fetch subtitles, and generate structured test reports.",
+  "license": "MIT",
+  "private": false,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "report:game": "node tools/game-search-report.js",
+    "report:urls": "node tools/downsub-report.js",
+    "report:game:example": "node tools/game-search-report.js --config config/example.config.json --game-name \"Anime Expeditions\"",
+    "report:urls:example": "node tools/downsub-report.js --config config/example.config.json --file examples/urls.example.txt"
+  }
+}

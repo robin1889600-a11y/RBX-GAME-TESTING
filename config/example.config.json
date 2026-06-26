@@ -1,0 +1,12 @@
+{
+  "preferredLangs": ["en", "en-US", "en-GB", "zh-CN", "zh-TW"],
+  "gameSearch": {
+    "outDir": "./game",
+    "maxCandidates": 40,
+    "maxVideos": 4,
+    "subtitleCheckTop": 12
+  },
+  "urlReport": {
+    "outDir": "./output"
+  }
+}
